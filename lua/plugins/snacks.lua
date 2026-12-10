@@ -33,6 +33,10 @@ return {
 
     picker = {
       sources = {
+        explorer = { hidden = true },
+        files = { hidden = true },
+        grep = { hidden = true },
+        grep_word = { hidden = true },
         notifications = {
           win = {
             preview = {
